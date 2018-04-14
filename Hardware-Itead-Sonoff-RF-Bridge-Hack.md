@@ -1,6 +1,6 @@
 This mod provides for the recognition of a wider set of remote control codes than those natively handled by the EFM8B1 auxiliary microcontroller inside the sonoff bridge. The EFM8B1 microcontroller (at the center of the image, just under the switch) is entirely bypassed, allowing the ESP8266 to take care of decoding and decoding the RC pulses in a more flexible way.
 
-![Sonoff RF Bridge](/images/rf-hack-400.jpg)
+![Sonoff RF Bridge](images/rf-hack-400.jpg)
 
 ## Software
 
@@ -8,13 +8,13 @@ This mod requires a patched version of espurna, that is aware that we have to en
 
 ## Receiver signal rewiring
 
-![Sonoff RF Bridge](/images/rf-hack-rx.jpg)
+![Sonoff RF Bridge](images/rf-hack-rx.jpg)
 
 The output of the UHF receiver, pin 10, is routed directly to the unused GPIO4 pin of the ESP8266, which is exposed on one of the connectors. The original connection between the UHF receiver and the EFM8B1 microcontroller is left unchanged.
 
 ## Transmitter signal rewiring
 
-![Sonoff RF Bridge](/images/rf-hack-tx.jpg)
+![Sonoff RF Bridge](images/rf-hack-tx.jpg)
 
 The EFM8B1 microcontroller MUST be excluded from the signal path cutting the trace as shown. The tx signal is generated directly on the GPIO5 pin of the ESP8266 and routed to the transmitter in place of the signal from EFM8B1.
 
