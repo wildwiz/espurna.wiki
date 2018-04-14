@@ -1,6 +1,6 @@
 # Itead Sonoff RF Bridge
 
-![Sonoff RF Bridge](images/devices/itead-sonoff-rfbridge.jpg)
+![Sonoff RF Bridge](/wiki/xoseperez/espurna/images/devices/itead-sonoff-rfbridge.jpg)
 
 |Property|Value|
 |---|---|
