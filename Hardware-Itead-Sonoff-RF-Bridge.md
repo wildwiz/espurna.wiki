@@ -1,6 +1,6 @@
 # Itead Sonoff RF Bridge
 
-![Sonoff RF Bridge](/wiki/xoseperez/espurna/images/devices/itead-sonoff-rfbridge.jpg)
+![Sonoff RF Bridge](https://raw.githubusercontent.com/wiki/xoseperez/espurna/images/devices/itead-sonoff-rfbridge.jpg)
 
 |Property|Value|
 |---|---|
@@ -15,7 +15,7 @@
 
 ## Flashing
 
-![Sonoff RF Bridge board](images/flashing/sonoff-rf-bridge-v2.jpg)
+![Sonoff RF Bridge board](https://raw.githubusercontent.com/wiki/xoseperez/espurna/images/flashing/sonoff-rf-bridge-v2.jpg)
 
 http://tinkerman.cat/hacking-sonoff-rf-bridge-433/
 
