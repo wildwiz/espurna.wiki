@@ -1,5 +1,3 @@
-# Itead Sonoff RF Bridge hardware hack
-
 This mod provides for the recognition of a wider set of remote control codes than those natively handled by the EFM8B1 auxiliary microcontroller inside the sonoff bridge. The EFM8B1 microcontroller (at the center of the image, just under the switch) is entirely bypassed, allowing the ESP8266 to take care of decoding and decoding the RC pulses in a more flexible way.
 
 ![Sonoff RF Bridge](https://raw.githubusercontent.com/wiki/wildwiz/espurna/images/rf-hack-400.jpg)
