@@ -9,6 +9,9 @@ in https://docs.tuya.com/en/hardware/WiFi-module/wifi-e1s-module.html
 
 ![ZLD-44EU-W](images/tywe2s.jpg)
 
-While the TYM-E3S module exposes all the pins required to reprogram the device, the TYM-E2S does not expose IO0 on the edge connector. There is a test pad on the back of the device, that needs to be temporary shorted to ground during programming. 
+While the TYM-E3S module exposes all the pins required to reprogram the device, the TYM-E2S does not expose on the edge connector the GPIO0, required to put the ESP8266/85 in bootstrap mode. 
 
+![GPIO0](images/tywe2s-pins.jpg)
+
+There is a test pad on the back of the device, that needs to be temporary shorted to ground during programming. 
 Note that once the espurna FW is onboard, updates and changes can be done with the OTA feature of the firmware without accessing the device again.
