@@ -3,6 +3,10 @@ All the four socket and the power supply are switchable and software-controlled.
 
 ![ZLD-44EU-W](images/zld-44eu-w.jpg)
 
-The hardware is based on TYM-E2S WI-FI module, featuring Expressif's ESP8285.
+The hardware is based on TYW-E2S WI-FI module, already mentioned with the TYW-E3S in https://github.com/xoseperez/espurna/issues/657 and documented here https://docs.tuya.com/en/hardware/WiFi-module/wifi-e1s-module.html
 
-While the TYM-E3S module has all
+![ZLD-44EU-W](images/tywe2s.jpg)
+
+While the TYM-E3S module exposes all the pins required to reprogram the device, the TYM-E2S does not expose IO0 on the edge connector. There is a test pad on the back of the device, that needs to be temporary shorted to ground during programming. 
+
+Note that once the espurna FW is onboard, updates and changes can be done with the OTA feature of the firmware without accessing the device again.
