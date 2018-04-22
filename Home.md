@@ -1,2 +1,2 @@
-[Sonoff RF Bridge - hardware+firmware modification to recognize more types of RC Controllers](Hardware-Itead-Sonoff-RF-Bridge-Hack)
-[Zhilde ZLD-44EU-W Power Strip - flashing espurna](Zhilde-ZLD-44EU-W-espurna)
+* [Sonoff RF Bridge - hardware+firmware modification to recognize more types of RC Controllers](Hardware-Itead-Sonoff-RF-Bridge-Hack)
+* [Zhilde ZLD-44EU-W Power Strip - flashing espurna](Zhilde-ZLD-44EU-W-espurna)
