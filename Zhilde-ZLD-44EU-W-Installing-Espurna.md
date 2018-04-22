@@ -5,4 +5,4 @@ All the four socket and the power supply are switchable and software-controlled.
 
 The hardware is based on TYM-E2S WI-FI module, featuring Expressif's ESP8285.
 
-While the TYM-E3S module
+While the TYM-E3S module has all
