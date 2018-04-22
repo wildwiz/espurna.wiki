@@ -15,3 +15,5 @@ While the TYM-E3S module exposes all the pins required to reprogram the device, 
 
 There is a test pad on the back of the device, that needs to be temporary shorted to ground during programming. 
 Note that once the espurna FW is onboard, updates and changes can be done with the OTA feature of the firmware without accessing the device again.
+
+After flashing the device, the SWITCH #1 is associated with the socket closest to the power cord (rightmost in the picture above). The others follow and SWITCH #4 is the closest to the USB sockets. The usb power supply is controlled by SWITCH #5
