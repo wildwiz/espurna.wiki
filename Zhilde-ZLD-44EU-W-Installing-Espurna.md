@@ -3,7 +3,9 @@ All the four socket and the power supply are switchable and software-controlled.
 
 ![ZLD-44EU-W](images/zld-44eu-w.jpg)
 
-The hardware is based on TYW-E2S WI-FI module, already mentioned with the TYW-E3S in https://github.com/xoseperez/espurna/issues/657 and documented here https://docs.tuya.com/en/hardware/WiFi-module/wifi-e1s-module.html
+The hardware is based on TYW-E2S WI-FI module, already mentioned by gn0st1c along with the TYW-E3S 
+in https://github.com/xoseperez/espurna/issues/657 and documented 
+in https://docs.tuya.com/en/hardware/WiFi-module/wifi-e1s-module.html
 
 ![ZLD-44EU-W](images/tywe2s.jpg)
 
