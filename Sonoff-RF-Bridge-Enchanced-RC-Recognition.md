@@ -4,7 +4,7 @@ This mod provides for the recognition of a wider set of remote control codes tha
 
 ## Software
 
-This mod requires a patched version of espurna, that is aware that we have to encode/decode the signals in software rather than talk to the microcontroller. The modded software is available here: https://github.com/wildwiz/espurna/tree/direct-rfb
+This mod requires a patched version of espurna, that is aware that we have to encode/decode the signals in software rather than talk to the microcontroller. The modded software is available here: https://github.com/wildwiz/espurna/tree/rfb-direct
 
 ## Receiver signal rewiring
 
