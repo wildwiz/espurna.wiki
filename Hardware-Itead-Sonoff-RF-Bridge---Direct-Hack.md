@@ -75,4 +75,4 @@ The connections can be made either with simple wire or (recommended) with a resi
 
 ## Cutting traces
 
-The easiest way to cut traces is with the corner/edge of small flat screwdriver. A cutter will do too, but with a screwdriver you can apply more force. Be careful to obtain a cut clean, without leaving copper shorting either side of the cut line with the adjacent ones.
+The easiest way to cut traces is with the corner/edge of small flat screwdriver. A cutter will do too, but with a screwdriver you can apply more force. Be careful to obtain a clean cut, without leaving copper shorting either side of the cut line with the adjacent ones. If the cut is not deep enough, you will just smear the copper and short the trace with the adjacent ones.
