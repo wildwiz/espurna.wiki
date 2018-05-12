@@ -6,13 +6,13 @@ Many thanks to [**@wildwiz**](https://github.com/wildwiz) for documenting and de
 |---|---|
 |Build flags|`ITEAD_SONOFF_RFBRIDGE, RFB_DIRECT=1`|
 
-This upgrade provides for the recognition of a wider set of remote control codes than those natively handled by the EFM8B1 auxiliary microcontroller inside the sonoff bridge. The EFM8B1 microcontroller (at the center of the image, just under the switch) is entirely bypassed, allowing the ESP8266 to take care of decoding and decoding the RC pulses in a more flexible way.
+This upgrade provides for the recognition of a wider set of remote control codes than those natively handled by the EFM8B1 auxiliary microcontroller inside the sonoff bridge. The EFM8B1 microcontroller is entirely bypassed, allowing the ESP8266 to take care of decoding and decoding the RC pulses in a more flexible way.
 
 # Software
 
-This upgrade requires a ESPurna to be compiled using the **RFB_DIRECT** setting set to 1 (available since 1.12.6), so that the firmware is aware that we have to encode/decode the signals in software rather than talk to the EFM8B1 microcontroller. 
+This upgrade requires a ESPurna to be compiled using the setting `RFB_DIRECT=1` (available since 1.12.6), so that the firmware is aware that we have to encode/decode the signals in software rather than talk to the EFM8B1 microcontroller. 
 
-The firmware, available as **_espurna-x.x.x-itead-sonoff-rfbridge-direct.bin_** under https://github.com/xoseperez/espurna/releases will work ONLY if the hardware modification below has been applied. An unmodified sonoff board it will receive nothing from the remote.
+The specific firmware, is available as **_espurna-`x.x.x`-itead-sonoff-rfbridge-`direct`.bin_** under https://github.com/xoseperez/espurna/releases. This firmware will work ONLY if the hardware modification below has been applied. An unmodified sonoff board it will receive nothing from the remote.
 
 # Hardware modifications
 
@@ -59,14 +59,20 @@ It is recommended to use a resistor to connect GPIO5 and R13 on the UHF transimt
 
 **_IMPORTANT: DO NOT TRUST the markings IO4 IO5 on the board, use the pin indicated in the image for your board type._**
 
-### USB data lines (ONLY FOR R2 BOARDS)
+### USB data lines deactivation (ONLY FOR R2 BOARDS)
 
 ![USB signal path](images/devices/rfbridge/mod-cut-usb-r2v1-final-800.png)
 
-**ONLY for R2 boards:** The R2 boards connect pins GPIO4 and GPIO5 to the usb data lines of the power connector. 
+**ONLY for R2 boards:** The R2 boards connect pins GPIO4 and GPIO5 to the usb data lines of the power connector. Compliant USB chargers/power supply are expected to short the two pins together, which is no good for the modifications applied. These lines are not used by the original firmware, nor by espurna.
 
-The traces toward the usb connector need to be cut to avoid interference by the USB wiring. Compliant USB chargers/power supply are expected to short the two pins together, which is no good for the modifications applied. These lines are not used by the original firmware, nor by espurna.
+The traces toward the usb connector need to be cut to avoid interference by the USB wiring. 
 
 # Notes
 
+## Connections
+
 The connections can be made either with simple wire or (recommended) with a resistor (anything in the range 180-680 ohms, 1/4 1/8 W will do). The advantage of using a resistance is that if you inadvertently solder the wrong pins, the resistor will prevent any damage to the semiconductors. This is especially true for the TX side of the transmitter modification, as the track where to solder the resistor is really very thin and it is easy to short the connection to ground by mistake.
+
+## Cutting traces
+
+The easiest way to cut traces is with the corner/edge of small flat screwdriver. A cutter will do too, but with a screwdriver you can apply more force. Be careful to obtain a clean cut, without leaving copper shorting either side of the cut line with the adjacent ones. If the cut is not deep enough, you will just smear the copper and short the trace with the adjacent ones.
