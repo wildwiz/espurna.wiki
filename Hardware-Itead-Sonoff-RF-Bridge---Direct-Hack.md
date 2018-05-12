@@ -10,7 +10,7 @@ This upgrade provides for the recognition of a wider set of remote control codes
 
 # Software
 
-This upgrade requires a ESPurna to be compiled using the **RFB_DIRECT** setting set to 1 (available since 1.12.6), so that the firmware is aware that we have to encode/decode the signals in software rather than talk to the EFM8B1 microcontroller. 
+This upgrade requires a ESPurna to be compiled using the setting `RFB_DIRECT=1` (available since 1.12.6), so that the firmware is aware that we have to encode/decode the signals in software rather than talk to the EFM8B1 microcontroller. 
 
 The firmware, available as **_espurna-x.x.x-itead-sonoff-rfbridge-direct.bin_** under https://github.com/xoseperez/espurna/releases will work ONLY if the hardware modification below has been applied. An unmodified sonoff board it will receive nothing from the remote.
 
