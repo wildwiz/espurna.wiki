@@ -6,7 +6,7 @@ Many thanks to [**@wildwiz**](https://github.com/wildwiz) for documenting and de
 |---|---|
 |Build flags|`ITEAD_SONOFF_RFBRIDGE, RFB_DIRECT=1`|
 
-This upgrade provides for the recognition of a wider set of remote control codes than those natively handled by the EFM8B1 auxiliary microcontroller inside the sonoff bridge. The EFM8B1 microcontroller (at the center of the image, just under the switch) is entirely bypassed, allowing the ESP8266 to take care of decoding and decoding the RC pulses in a more flexible way.
+This upgrade provides for the recognition of a wider set of remote control codes than those natively handled by the EFM8B1 auxiliary microcontroller inside the sonoff bridge. The EFM8B1 microcontroller is entirely bypassed, allowing the ESP8266 to take care of decoding and decoding the RC pulses in a more flexible way.
 
 # Software
 
